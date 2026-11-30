@@ -1,0 +1,29 @@
+1. Třída Jídlo  (2 body)
+Atributy:
+	typ jídla (může být "polévka" nebo "hlavní chod")
+	název jídla (string)
+	cena jídla (double)
+Třída bude obsahovat virtuální funkci pro výpis všech informací o jídle
+
+2. Třída Polévka odvozená od třídy Jídlo  (1 bod)
+Atribut:
+   objem polévky v ml
+Třída bude překrývat virtuální funkci z rodičovské třídy - do konzole vypíše všechny informace o jídle včetně informace o objemu polévky
+
+3. Třída Hlavní chod odvozená od třídy Jídlo  (1 bod)
+Atribut:
+	váha pokrmu v gramech
+Třída bude překrývat virtuální funkci z rodičovské třídy - do konzole vypíše všechny informace o jídle včetně informace o váze hlavního chodu
+
+4. Třída Objednávka  (3 body)
+Tato třída bude spravovat objednaná jídla  - polévky a hlavní chody (vector) 
+Třída bude obsahovat funkci pro vypsání všech jídel v objednávce
+Třída bude obsahovat funkci pro zjištění ceny za všechny jídla
+
+5. Demonstrujte použití ve funkci main (vytvořte objednávku několika jídel a do konzole vypište všechna jídla včetně celkové ceny  (1 bod)
+
+6. Dbejte na: (2 body) 
+	čitelnost kódu
+	každou funkci stručně okomentujte
+	využívejte "const" všude, kde je to vhodné
+    	výsledný kód musí být funkční - schopen překladu (nefunkční části před odevzdáním zakomentujte)
